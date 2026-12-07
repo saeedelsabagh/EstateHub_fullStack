@@ -1,0 +1,11 @@
+services:
+  web:
+    ports: !reset []
+    networks:
+      edge:
+        aliases: [estatehub-web]
+
+networks:
+  edge:
+    external: true
+    name: estatehub-edge

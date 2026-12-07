@@ -1,0 +1,3 @@
+estate-hub-1.duckdns.org {
+	reverse_proxy estatehub-web:8080
+}
